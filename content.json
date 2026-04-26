@@ -1,0 +1,19 @@
+{
+  "name": "Tuscan Sky Hair Salon",
+  "tagline": "Your neighborhood favorite.",
+  "about": "Welcome to Tuscan Sky Hair Salon. We're proud to serve Saint Louis.",
+  "services": [],
+  "phone": "+13145184247",
+  "address": "5761 Chippewa Street, Saint Louis, MO, 63109",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63109",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#ead711",
+    "accent": "#6eec7b"
+  },
+  "recommended_domain": "tuscanskyhairsalon.us",
+  "template": "bold"
+}
